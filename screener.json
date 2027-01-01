@@ -1,12 +1,12 @@
 {
-  "sync_time": "01 Jan 2027, 15:56 IST",
+  "sync_time": "01 Jan 2027, 23:52 IST",
   "market_summary": {
     "nifty_spot": 22776.1,
     "nifty_pct": -0.55,
     "india_vix": 13.61,
     "vix_pct": 0.52,
     "advances": 89,
-    "declines": 96,
+    "declines": 95,
     "strongest_sector": "Cap Mkts",
     "weakest_sector": "Insurance",
     "nifty_pcr": 0.88,
@@ -3362,12 +3362,12 @@
       "pct_display": "0.82",
       "day_high": 566.65,
       "day_low": 554.6,
-      "vwap": 561.69,
-      "vwap_gap": 0.06,
+      "vwap": 561.83,
+      "vwap_gap": 0.03,
       "hyperflow": "5.6x",
       "max_hyperflow": "9.0x",
       "min_hyperflow": "3.1x",
-      "vol_spurt": "0.48x",
+      "vol_spurt": "0.43x",
       "has_news": false,
       "candles": [
         {
@@ -10044,12 +10044,12 @@
       "pct_display": "1.10",
       "day_high": 1683.4,
       "day_low": 1650.4,
-      "vwap": 1666.62,
-      "vwap_gap": 0.81,
+      "vwap": 1666.89,
+      "vwap_gap": 0.8,
       "hyperflow": "3.2x",
       "max_hyperflow": "5.1x",
       "min_hyperflow": "1.8x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.3x",
       "has_news": false,
       "candles": [
         {
@@ -19298,12 +19298,12 @@
       "pct_display": "0.28",
       "day_high": 212.41,
       "day_low": 209.0,
-      "vwap": 210.23,
-      "vwap_gap": -0.47,
+      "vwap": 209.92,
+      "vwap_gap": -0.32,
       "hyperflow": "5.5x",
       "max_hyperflow": "8.8x",
       "min_hyperflow": "3.0x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.25x",
       "has_news": false,
       "candles": [
         {
@@ -25211,12 +25211,12 @@
       "pct_display": "1.10",
       "day_high": 1683.4,
       "day_low": 1650.4,
-      "vwap": 1666.62,
-      "vwap_gap": 0.81,
+      "vwap": 1666.89,
+      "vwap_gap": 0.8,
       "hyperflow": "3.2x",
       "max_hyperflow": "5.1x",
       "min_hyperflow": "1.8x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.3x",
       "has_news": false,
       "candles": [
         {
@@ -27775,7 +27775,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Negative Gamma",
       "ob_color": "tag-purple",
       "ob_rating": 4,
@@ -28037,7 +28037,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Negative Gamma",
       "ob_color": "tag-purple",
       "ob_rating": -4,
@@ -28299,7 +28299,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Negative Gamma",
       "ob_color": "tag-purple",
       "ob_rating": 3,
@@ -28561,7 +28561,7 @@
         "DL": "YES",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Negative Gamma",
       "ob_color": "tag-purple",
       "ob_rating": -5,
@@ -28823,7 +28823,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Negative Gamma",
       "ob_color": "tag-purple",
       "ob_rating": 3,
@@ -29085,7 +29085,7 @@
         "DL": "YES",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -5,
@@ -29347,7 +29347,7 @@
         "DL": "YES",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -4,
@@ -29609,7 +29609,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -29871,7 +29871,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -30133,7 +30133,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -30395,7 +30395,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -30657,7 +30657,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -30919,7 +30919,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -31181,7 +31181,7 @@
         "DL": "YES",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -5,
@@ -31443,7 +31443,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -31705,7 +31705,7 @@
         "DL": "YES",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -5,
@@ -31967,7 +31967,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -32229,7 +32229,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -32491,7 +32491,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -32753,7 +32753,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -33015,7 +33015,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -33277,7 +33277,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -33539,7 +33539,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -33801,7 +33801,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -34063,7 +34063,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -34325,7 +34325,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -34587,7 +34587,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -34849,7 +34849,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -35111,7 +35111,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -35373,7 +35373,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -35635,7 +35635,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -35897,7 +35897,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -36159,7 +36159,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -36421,7 +36421,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -36683,7 +36683,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -36945,7 +36945,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -37207,7 +37207,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -37469,7 +37469,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -37731,7 +37731,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -37993,7 +37993,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -38255,7 +38255,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -38517,7 +38517,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -38779,7 +38779,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -39041,7 +39041,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -39303,7 +39303,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -39565,7 +39565,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -39827,7 +39827,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -40089,7 +40089,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -40351,7 +40351,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -40613,7 +40613,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -40875,7 +40875,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -41137,7 +41137,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -41399,7 +41399,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -41661,7 +41661,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -41676,12 +41676,12 @@
       "pct_display": "1.10",
       "day_high": 1683.4,
       "day_low": 1650.4,
-      "vwap": 1666.62,
-      "vwap_gap": 0.81,
+      "vwap": 1666.89,
+      "vwap_gap": 0.8,
       "hyperflow": "3.2x",
       "max_hyperflow": "5.1x",
       "min_hyperflow": "1.8x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.3x",
       "has_news": false,
       "candles": [
         {
@@ -41923,7 +41923,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -42185,7 +42185,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -42447,7 +42447,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -42709,7 +42709,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -42971,7 +42971,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -43233,7 +43233,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -43495,7 +43495,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -43757,7 +43757,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -44019,7 +44019,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -44281,7 +44281,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -44543,7 +44543,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -44805,7 +44805,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -45067,7 +45067,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -45329,7 +45329,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -45591,7 +45591,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -45853,7 +45853,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -46115,7 +46115,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -46377,7 +46377,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -46639,7 +46639,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -46654,12 +46654,12 @@
       "pct_display": "0.82",
       "day_high": 566.65,
       "day_low": 554.6,
-      "vwap": 561.69,
-      "vwap_gap": 0.06,
+      "vwap": 561.83,
+      "vwap_gap": 0.03,
       "hyperflow": "5.6x",
       "max_hyperflow": "9.0x",
       "min_hyperflow": "3.1x",
-      "vol_spurt": "0.48x",
+      "vol_spurt": "0.43x",
       "has_news": false,
       "candles": [
         {
@@ -46901,274 +46901,12 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 4,
       "ob_sup_res": "S: 557.1 | R: 566.0",
       "ob_4x4": "3/4"
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "sector": "Pharma",
-      "ltp": 1907.1,
-      "pct_chg": -0.81,
-      "pct_display": "0.81",
-      "day_high": 1919.9,
-      "day_low": 1895.7,
-      "vwap": 1907.92,
-      "vwap_gap": -0.04,
-      "hyperflow": "2.8x",
-      "max_hyperflow": "4.5x",
-      "min_hyperflow": "1.5x",
-      "vol_spurt": "0.46x",
-      "has_news": false,
-      "candles": [
-        {
-          "o": 1911.6,
-          "h": 1912.5,
-          "l": 1910.9,
-          "c": 1911.6,
-          "v": 1340.0
-        },
-        {
-          "o": 1911.6,
-          "h": 1911.7,
-          "l": 1908.2,
-          "c": 1909.8,
-          "v": 2235.0
-        },
-        {
-          "o": 1909.4,
-          "h": 1910.0,
-          "l": 1908.4,
-          "c": 1909.4,
-          "v": 1646.0
-        },
-        {
-          "o": 1909.1,
-          "h": 1909.9,
-          "l": 1908.0,
-          "c": 1908.5,
-          "v": 1352.0
-        },
-        {
-          "o": 1908.6,
-          "h": 1908.8,
-          "l": 1900.6,
-          "c": 1904.8,
-          "v": 19083.0
-        },
-        {
-          "o": 1904.8,
-          "h": 1905.0,
-          "l": 1904.0,
-          "c": 1904.5,
-          "v": 5140.0
-        },
-        {
-          "o": 1904.7,
-          "h": 1905.0,
-          "l": 1904.3,
-          "c": 1905.0,
-          "v": 2132.0
-        },
-        {
-          "o": 1905.0,
-          "h": 1905.0,
-          "l": 1904.3,
-          "c": 1905.0,
-          "v": 4265.0
-        },
-        {
-          "o": 1904.6,
-          "h": 1904.6,
-          "l": 1902.7,
-          "c": 1903.1,
-          "v": 5144.0
-        },
-        {
-          "o": 1902.6,
-          "h": 1905.0,
-          "l": 1902.6,
-          "c": 1904.2,
-          "v": 13506.0
-        },
-        {
-          "o": 1904.2,
-          "h": 1906.7,
-          "l": 1902.2,
-          "c": 1903.4,
-          "v": 61590.0
-        },
-        {
-          "o": 1903.1,
-          "h": 1904.0,
-          "l": 1901.2,
-          "c": 1901.2,
-          "v": 4666.0
-        },
-        {
-          "o": 1901.6,
-          "h": 1903.8,
-          "l": 1901.5,
-          "c": 1903.1,
-          "v": 10382.0
-        },
-        {
-          "o": 1903.0,
-          "h": 1903.8,
-          "l": 1902.6,
-          "c": 1903.0,
-          "v": 8480.0
-        },
-        {
-          "o": 1903.4,
-          "h": 1907.8,
-          "l": 1903.0,
-          "c": 1907.7,
-          "v": 50936.0
-        },
-        {
-          "o": 1907.7,
-          "h": 1908.7,
-          "l": 1907.0,
-          "c": 1907.9,
-          "v": 1974.0
-        },
-        {
-          "o": 1908.0,
-          "h": 1908.7,
-          "l": 1906.8,
-          "c": 1907.9,
-          "v": 1323.0
-        },
-        {
-          "o": 1908.0,
-          "h": 1908.9,
-          "l": 1906.0,
-          "c": 1907.9,
-          "v": 16511.0
-        },
-        {
-          "o": 1907.5,
-          "h": 1909.6,
-          "l": 1907.5,
-          "c": 1909.0,
-          "v": 13027.0
-        },
-        {
-          "o": 1909.0,
-          "h": 1909.0,
-          "l": 1907.8,
-          "c": 1908.7,
-          "v": 2095.0
-        },
-        {
-          "o": 1908.7,
-          "h": 1908.7,
-          "l": 1906.5,
-          "c": 1907.6,
-          "v": 3211.0
-        },
-        {
-          "o": 1907.9,
-          "h": 1908.6,
-          "l": 1906.8,
-          "c": 1908.5,
-          "v": 2440.0
-        },
-        {
-          "o": 1908.6,
-          "h": 1911.9,
-          "l": 1908.3,
-          "c": 1911.2,
-          "v": 14637.0
-        },
-        {
-          "o": 1911.2,
-          "h": 1911.8,
-          "l": 1911.1,
-          "c": 1911.8,
-          "v": 2846.0
-        },
-        {
-          "o": 1911.3,
-          "h": 1911.7,
-          "l": 1909.3,
-          "c": 1911.4,
-          "v": 2311.0
-        },
-        {
-          "o": 1911.5,
-          "h": 1911.5,
-          "l": 1909.3,
-          "c": 1909.6,
-          "v": 5527.0
-        },
-        {
-          "o": 1909.5,
-          "h": 1909.5,
-          "l": 1906.9,
-          "c": 1908.3,
-          "v": 10891.0
-        },
-        {
-          "o": 1907.8,
-          "h": 1908.6,
-          "l": 1905.6,
-          "c": 1906.4,
-          "v": 22148.0
-        },
-        {
-          "o": 1905.1,
-          "h": 1908.2,
-          "l": 1905.1,
-          "c": 1907.2,
-          "v": 15642.0
-        },
-        {
-          "o": 1907.2,
-          "h": 1909.0,
-          "l": 1906.9,
-          "c": 1909.0,
-          "v": 34627.0
-        },
-        {
-          "o": 1908.9,
-          "h": 1909.7,
-          "l": 1907.8,
-          "c": 1908.3,
-          "v": 14446.0
-        },
-        {
-          "o": 1908.3,
-          "h": 1912.9,
-          "l": 1906.1,
-          "c": 1907.1,
-          "v": 17607.0
-        }
-      ],
-      "bull_score": "1/4",
-      "bear_score": "1/4",
-      "rules_bull": {
-        "Breakout": "NO",
-        "Volume": "YES",
-        "PDH": "NO",
-        "Range": "NO"
-      },
-      "rules_bear": {
-        "Breakout": "NO",
-        "VWAP": "YES",
-        "DL": "NO",
-        "PDL": "NO"
-      },
-      "listed_at": "15:56",
-      "ob_signal": "Volume Profile (HVN)",
-      "ob_color": "tag-cyan",
-      "ob_rating": -3,
-      "ob_sup_res": "S: 1895.7 | R: 1919.9",
-      "ob_4x4": "1/4"
     },
     {
       "symbol": "360ONE",
@@ -47425,7 +47163,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -47687,7 +47425,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -47702,12 +47440,12 @@
       "pct_display": "0.75",
       "day_high": 11878.0,
       "day_low": 11649.0,
-      "vwap": 11756.77,
-      "vwap_gap": -0.19,
+      "vwap": 11757.88,
+      "vwap_gap": -0.2,
       "hyperflow": "6.2x",
       "max_hyperflow": "9.9x",
       "min_hyperflow": "3.4x",
-      "vol_spurt": "0.44x",
+      "vol_spurt": "0.43x",
       "has_news": false,
       "candles": [
         {
@@ -47949,7 +47687,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -48211,7 +47949,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -48473,7 +48211,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -48735,7 +48473,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -48997,7 +48735,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -49259,7 +48997,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -49521,7 +49259,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -49783,7 +49521,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -50045,7 +49783,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -50307,7 +50045,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -50569,7 +50307,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -50831,7 +50569,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -51093,7 +50831,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -4,
@@ -51355,7 +51093,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -51617,7 +51355,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -51879,7 +51617,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -52141,7 +51879,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -52403,7 +52141,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -52665,7 +52403,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -52927,7 +52665,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -53189,7 +52927,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -53451,7 +53189,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -53713,7 +53451,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -53975,7 +53713,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -54237,7 +53975,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -54499,7 +54237,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -54761,7 +54499,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -55023,7 +54761,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -55285,7 +55023,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -55547,7 +55285,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -55809,7 +55547,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -56071,7 +55809,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -56333,7 +56071,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -56595,7 +56333,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -56857,7 +56595,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -57119,7 +56857,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -57381,7 +57119,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -57643,7 +57381,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -57905,7 +57643,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -58167,7 +57905,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -58429,7 +58167,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -58691,7 +58429,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -58953,7 +58691,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -59215,7 +58953,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -59477,7 +59215,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -59739,7 +59477,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -60001,7 +59739,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -60263,7 +60001,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -60273,16 +60011,16 @@
     {
       "symbol": "ATGL",
       "sector": "Gas",
-      "ltp": 452.35,
-      "pct_chg": -0.41,
-      "pct_display": "0.41",
+      "ltp": 452.15,
+      "pct_chg": -0.45,
+      "pct_display": "0.45",
       "day_high": 453.55,
       "day_low": 446.55,
       "vwap": 450.75,
-      "vwap_gap": 0.35,
-      "hyperflow": "2.5x",
-      "max_hyperflow": "4.0x",
-      "min_hyperflow": "1.4x",
+      "vwap_gap": 0.31,
+      "hyperflow": "4.0x",
+      "max_hyperflow": "6.4x",
+      "min_hyperflow": "2.2x",
       "vol_spurt": "0.27x",
       "has_news": false,
       "candles": [
@@ -60506,9 +60244,9 @@
         {
           "o": 452.65,
           "h": 452.95,
-          "l": 452.1,
-          "c": 452.35,
-          "v": 10555.0
+          "l": 450.25,
+          "c": 452.15,
+          "v": 17817.0
         }
       ],
       "bull_score": "1/4",
@@ -60525,10 +60263,10 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
-      "ob_rating": -1,
+      "ob_rating": -2,
       "ob_sup_res": "S: 446.8 | R: 453.35",
       "ob_4x4": "1/4"
     },
@@ -60787,7 +60525,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 5,
@@ -61049,7 +60787,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -61311,7 +61049,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -61573,7 +61311,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -61835,7 +61573,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -62097,7 +61835,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -62359,7 +62097,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 2,
@@ -62621,7 +62359,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -62883,7 +62621,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -63145,7 +62883,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -63407,7 +63145,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -63669,7 +63407,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -63931,7 +63669,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -64193,7 +63931,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -64455,7 +64193,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -64470,12 +64208,12 @@
       "pct_display": "0.28",
       "day_high": 212.41,
       "day_low": 209.0,
-      "vwap": 210.23,
-      "vwap_gap": -0.47,
+      "vwap": 209.92,
+      "vwap_gap": -0.32,
       "hyperflow": "5.5x",
       "max_hyperflow": "8.8x",
       "min_hyperflow": "3.0x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.25x",
       "has_news": false,
       "candles": [
         {
@@ -64717,7 +64455,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -64979,7 +64717,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -65241,7 +64979,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 1,
@@ -65503,7 +65241,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -65765,7 +65503,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -66027,7 +65765,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -66289,7 +66027,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -66551,7 +66289,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -66813,7 +66551,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -67075,7 +66813,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -67337,7 +67075,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -67599,7 +67337,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -67861,7 +67599,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -68123,7 +67861,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -68385,7 +68123,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -68647,7 +68385,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -68909,7 +68647,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -69171,7 +68909,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -69186,12 +68924,12 @@
       "pct_display": "0.14",
       "day_high": 114.67,
       "day_low": 112.95,
-      "vwap": 113.8,
-      "vwap_gap": 0.18,
+      "vwap": 113.82,
+      "vwap_gap": 0.16,
       "hyperflow": "9.5x",
       "max_hyperflow": "15.2x",
       "min_hyperflow": "5.2x",
-      "vol_spurt": "0.31x",
+      "vol_spurt": "0.28x",
       "has_news": false,
       "candles": [
         {
@@ -69433,7 +69171,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -69695,7 +69433,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -69957,7 +69695,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -70219,7 +69957,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -70481,7 +70219,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -70743,7 +70481,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -71005,7 +70743,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -71267,7 +71005,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -71529,7 +71267,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -71791,7 +71529,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -72053,7 +71791,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -72315,7 +72053,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -72577,7 +72315,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 2,
@@ -72839,7 +72577,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -73101,7 +72839,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -73363,7 +73101,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -73625,7 +73363,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -73887,7 +73625,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -73902,12 +73640,12 @@
       "pct_display": "0.06",
       "day_high": 135580.0,
       "day_low": 134140.0,
-      "vwap": 134922.41,
+      "vwap": 134924.83,
       "vwap_gap": 0.02,
       "hyperflow": "2.9x",
       "max_hyperflow": "4.6x",
       "min_hyperflow": "1.6x",
-      "vol_spurt": "0.87x",
+      "vol_spurt": "0.81x",
       "has_news": false,
       "candles": [
         {
@@ -74149,7 +73887,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -74411,7 +74149,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -74673,7 +74411,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -74935,7 +74673,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -75197,7 +74935,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 4,
@@ -75459,7 +75197,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -75721,7 +75459,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -75983,7 +75721,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -80454,12 +80192,12 @@
       "pct_display": "1.10",
       "day_high": 1683.4,
       "day_low": 1650.4,
-      "vwap": 1666.62,
-      "vwap_gap": 0.81,
+      "vwap": 1666.89,
+      "vwap_gap": 0.8,
       "hyperflow": "3.2x",
       "max_hyperflow": "5.1x",
       "min_hyperflow": "1.8x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.3x",
       "has_news": false,
       "candles": [
         {
@@ -91720,12 +91458,12 @@
       "pct_display": "0.82",
       "day_high": 566.65,
       "day_low": 554.6,
-      "vwap": 561.69,
-      "vwap_gap": 0.06,
+      "vwap": 561.83,
+      "vwap_gap": 0.03,
       "hyperflow": "5.6x",
       "max_hyperflow": "9.0x",
       "min_hyperflow": "3.1x",
-      "vol_spurt": "0.48x",
+      "vol_spurt": "0.43x",
       "has_news": false,
       "candles": [
         {
@@ -95650,12 +95388,12 @@
       "pct_display": "0.28",
       "day_high": 212.41,
       "day_low": 209.0,
-      "vwap": 210.23,
-      "vwap_gap": -0.47,
+      "vwap": 209.92,
+      "vwap_gap": -0.32,
       "hyperflow": "5.5x",
       "max_hyperflow": "8.8x",
       "min_hyperflow": "3.0x",
-      "vol_spurt": "0.32x",
+      "vol_spurt": "0.25x",
       "has_news": false,
       "candles": [
         {
@@ -96683,7 +96421,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -96947,7 +96685,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -97211,7 +96949,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -97475,7 +97213,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -97739,7 +97477,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -98003,7 +97741,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -98267,7 +98005,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -98531,7 +98269,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -98795,7 +98533,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -99059,7 +98797,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -99323,7 +99061,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -99587,7 +99325,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -99851,7 +99589,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -100115,7 +99853,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -100379,7 +100117,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -100643,7 +100381,7 @@
         "DL": "YES",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -100907,7 +100645,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -101171,7 +100909,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -101435,7 +101173,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -101699,7 +101437,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -101963,7 +101701,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -102227,7 +101965,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -102491,7 +102229,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -102755,7 +102493,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -103019,7 +102757,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -103283,7 +103021,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -103547,7 +103285,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -103811,7 +103549,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -104075,7 +103813,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 3,
@@ -104339,7 +104077,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -104603,7 +104341,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -104867,7 +104605,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -105131,7 +104869,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 3,
@@ -105395,7 +105133,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -105659,7 +105397,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -105923,7 +105661,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -106187,7 +105925,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -106451,7 +106189,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -106715,7 +106453,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -106979,7 +106717,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -107243,7 +106981,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -3,
@@ -107260,12 +106998,12 @@
       "pct_display": "0.75",
       "day_high": 11878.0,
       "day_low": 11649.0,
-      "vwap": 11756.77,
-      "vwap_gap": -0.19,
+      "vwap": 11757.88,
+      "vwap_gap": -0.2,
       "hyperflow": "6.2x",
       "max_hyperflow": "9.9x",
       "min_hyperflow": "3.4x",
-      "vol_spurt": "0.44x",
+      "vol_spurt": "0.43x",
       "has_news": false,
       "candles": [
         {
@@ -107507,7 +107245,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -107771,276 +107509,12 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
       "ob_sup_res": "S: 3312.0 | R: 3385.0",
       "ob_4x4": "2/4",
-      "combine_score": "1/3",
-      "combine_val": 1
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "sector": "Pharma",
-      "ltp": 1907.1,
-      "pct_chg": -0.81,
-      "pct_display": "0.81",
-      "day_high": 1919.9,
-      "day_low": 1895.7,
-      "vwap": 1907.92,
-      "vwap_gap": -0.04,
-      "hyperflow": "2.8x",
-      "max_hyperflow": "4.5x",
-      "min_hyperflow": "1.5x",
-      "vol_spurt": "0.46x",
-      "has_news": false,
-      "candles": [
-        {
-          "o": 1911.6,
-          "h": 1912.5,
-          "l": 1910.9,
-          "c": 1911.6,
-          "v": 1340.0
-        },
-        {
-          "o": 1911.6,
-          "h": 1911.7,
-          "l": 1908.2,
-          "c": 1909.8,
-          "v": 2235.0
-        },
-        {
-          "o": 1909.4,
-          "h": 1910.0,
-          "l": 1908.4,
-          "c": 1909.4,
-          "v": 1646.0
-        },
-        {
-          "o": 1909.1,
-          "h": 1909.9,
-          "l": 1908.0,
-          "c": 1908.5,
-          "v": 1352.0
-        },
-        {
-          "o": 1908.6,
-          "h": 1908.8,
-          "l": 1900.6,
-          "c": 1904.8,
-          "v": 19083.0
-        },
-        {
-          "o": 1904.8,
-          "h": 1905.0,
-          "l": 1904.0,
-          "c": 1904.5,
-          "v": 5140.0
-        },
-        {
-          "o": 1904.7,
-          "h": 1905.0,
-          "l": 1904.3,
-          "c": 1905.0,
-          "v": 2132.0
-        },
-        {
-          "o": 1905.0,
-          "h": 1905.0,
-          "l": 1904.3,
-          "c": 1905.0,
-          "v": 4265.0
-        },
-        {
-          "o": 1904.6,
-          "h": 1904.6,
-          "l": 1902.7,
-          "c": 1903.1,
-          "v": 5144.0
-        },
-        {
-          "o": 1902.6,
-          "h": 1905.0,
-          "l": 1902.6,
-          "c": 1904.2,
-          "v": 13506.0
-        },
-        {
-          "o": 1904.2,
-          "h": 1906.7,
-          "l": 1902.2,
-          "c": 1903.4,
-          "v": 61590.0
-        },
-        {
-          "o": 1903.1,
-          "h": 1904.0,
-          "l": 1901.2,
-          "c": 1901.2,
-          "v": 4666.0
-        },
-        {
-          "o": 1901.6,
-          "h": 1903.8,
-          "l": 1901.5,
-          "c": 1903.1,
-          "v": 10382.0
-        },
-        {
-          "o": 1903.0,
-          "h": 1903.8,
-          "l": 1902.6,
-          "c": 1903.0,
-          "v": 8480.0
-        },
-        {
-          "o": 1903.4,
-          "h": 1907.8,
-          "l": 1903.0,
-          "c": 1907.7,
-          "v": 50936.0
-        },
-        {
-          "o": 1907.7,
-          "h": 1908.7,
-          "l": 1907.0,
-          "c": 1907.9,
-          "v": 1974.0
-        },
-        {
-          "o": 1908.0,
-          "h": 1908.7,
-          "l": 1906.8,
-          "c": 1907.9,
-          "v": 1323.0
-        },
-        {
-          "o": 1908.0,
-          "h": 1908.9,
-          "l": 1906.0,
-          "c": 1907.9,
-          "v": 16511.0
-        },
-        {
-          "o": 1907.5,
-          "h": 1909.6,
-          "l": 1907.5,
-          "c": 1909.0,
-          "v": 13027.0
-        },
-        {
-          "o": 1909.0,
-          "h": 1909.0,
-          "l": 1907.8,
-          "c": 1908.7,
-          "v": 2095.0
-        },
-        {
-          "o": 1908.7,
-          "h": 1908.7,
-          "l": 1906.5,
-          "c": 1907.6,
-          "v": 3211.0
-        },
-        {
-          "o": 1907.9,
-          "h": 1908.6,
-          "l": 1906.8,
-          "c": 1908.5,
-          "v": 2440.0
-        },
-        {
-          "o": 1908.6,
-          "h": 1911.9,
-          "l": 1908.3,
-          "c": 1911.2,
-          "v": 14637.0
-        },
-        {
-          "o": 1911.2,
-          "h": 1911.8,
-          "l": 1911.1,
-          "c": 1911.8,
-          "v": 2846.0
-        },
-        {
-          "o": 1911.3,
-          "h": 1911.7,
-          "l": 1909.3,
-          "c": 1911.4,
-          "v": 2311.0
-        },
-        {
-          "o": 1911.5,
-          "h": 1911.5,
-          "l": 1909.3,
-          "c": 1909.6,
-          "v": 5527.0
-        },
-        {
-          "o": 1909.5,
-          "h": 1909.5,
-          "l": 1906.9,
-          "c": 1908.3,
-          "v": 10891.0
-        },
-        {
-          "o": 1907.8,
-          "h": 1908.6,
-          "l": 1905.6,
-          "c": 1906.4,
-          "v": 22148.0
-        },
-        {
-          "o": 1905.1,
-          "h": 1908.2,
-          "l": 1905.1,
-          "c": 1907.2,
-          "v": 15642.0
-        },
-        {
-          "o": 1907.2,
-          "h": 1909.0,
-          "l": 1906.9,
-          "c": 1909.0,
-          "v": 34627.0
-        },
-        {
-          "o": 1908.9,
-          "h": 1909.7,
-          "l": 1907.8,
-          "c": 1908.3,
-          "v": 14446.0
-        },
-        {
-          "o": 1908.3,
-          "h": 1912.9,
-          "l": 1906.1,
-          "c": 1907.1,
-          "v": 17607.0
-        }
-      ],
-      "bull_score": "1/4",
-      "bear_score": "1/4",
-      "rules_bull": {
-        "Breakout": "NO",
-        "Volume": "YES",
-        "PDH": "NO",
-        "Range": "NO"
-      },
-      "rules_bear": {
-        "Breakout": "NO",
-        "VWAP": "YES",
-        "DL": "NO",
-        "PDL": "NO"
-      },
-      "listed_at": "15:56",
-      "ob_signal": "Volume Profile (HVN)",
-      "ob_color": "tag-cyan",
-      "ob_rating": -3,
-      "ob_sup_res": "S: 1895.7 | R: 1919.9",
-      "ob_4x4": "1/4",
       "combine_score": "1/3",
       "combine_val": 1
     },
@@ -108299,7 +107773,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -108563,7 +108037,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -108827,7 +108301,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -109091,7 +108565,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -3,
@@ -109355,7 +108829,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -3,
@@ -109619,7 +109093,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 3,
@@ -109883,7 +109357,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 2,
@@ -110147,7 +109621,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -110411,7 +109885,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -110675,7 +110149,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -110939,7 +110413,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -111203,7 +110677,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -111467,7 +110941,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -111731,7 +111205,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -111995,7 +111469,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -112259,7 +111733,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -112523,7 +111997,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -112540,12 +112014,12 @@
       "pct_display": "0.14",
       "day_high": 114.67,
       "day_low": 112.95,
-      "vwap": 113.8,
-      "vwap_gap": 0.18,
+      "vwap": 113.82,
+      "vwap_gap": 0.16,
       "hyperflow": "9.5x",
       "max_hyperflow": "15.2x",
       "min_hyperflow": "5.2x",
-      "vol_spurt": "0.31x",
+      "vol_spurt": "0.28x",
       "has_news": false,
       "candles": [
         {
@@ -112787,7 +112261,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -113051,7 +112525,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -113315,7 +112789,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -113579,7 +113053,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -113843,11 +113317,275 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
       "ob_sup_res": "S: 171.92 | R: 175.15",
+      "ob_4x4": "1/4",
+      "combine_score": "1/3",
+      "combine_val": 1
+    },
+    {
+      "symbol": "ATGL",
+      "sector": "Gas",
+      "ltp": 452.15,
+      "pct_chg": -0.45,
+      "pct_display": "0.45",
+      "day_high": 453.55,
+      "day_low": 446.55,
+      "vwap": 450.75,
+      "vwap_gap": 0.31,
+      "hyperflow": "4.0x",
+      "max_hyperflow": "6.4x",
+      "min_hyperflow": "2.2x",
+      "vol_spurt": "0.27x",
+      "has_news": false,
+      "candles": [
+        {
+          "o": 451.85,
+          "h": 451.85,
+          "l": 451.5,
+          "c": 451.5,
+          "v": 1204.0
+        },
+        {
+          "o": 451.45,
+          "h": 451.8,
+          "l": 451.15,
+          "c": 451.3,
+          "v": 4161.0
+        },
+        {
+          "o": 451.1,
+          "h": 451.35,
+          "l": 450.7,
+          "c": 451.0,
+          "v": 5207.0
+        },
+        {
+          "o": 451.0,
+          "h": 451.1,
+          "l": 450.5,
+          "c": 451.1,
+          "v": 1929.0
+        },
+        {
+          "o": 451.1,
+          "h": 451.75,
+          "l": 451.1,
+          "c": 451.75,
+          "v": 6936.0
+        },
+        {
+          "o": 451.85,
+          "h": 451.95,
+          "l": 451.65,
+          "c": 451.65,
+          "v": 8868.0
+        },
+        {
+          "o": 451.65,
+          "h": 451.8,
+          "l": 451.25,
+          "c": 451.55,
+          "v": 5461.0
+        },
+        {
+          "o": 451.55,
+          "h": 451.8,
+          "l": 451.25,
+          "c": 451.6,
+          "v": 5676.0
+        },
+        {
+          "o": 451.5,
+          "h": 451.5,
+          "l": 451.0,
+          "c": 451.1,
+          "v": 5102.0
+        },
+        {
+          "o": 451.1,
+          "h": 451.5,
+          "l": 450.9,
+          "c": 451.2,
+          "v": 3940.0
+        },
+        {
+          "o": 451.2,
+          "h": 451.5,
+          "l": 451.15,
+          "c": 451.35,
+          "v": 2056.0
+        },
+        {
+          "o": 451.35,
+          "h": 451.35,
+          "l": 450.15,
+          "c": 450.15,
+          "v": 2735.0
+        },
+        {
+          "o": 450.4,
+          "h": 450.8,
+          "l": 450.1,
+          "c": 450.65,
+          "v": 936.0
+        },
+        {
+          "o": 450.65,
+          "h": 450.9,
+          "l": 450.4,
+          "c": 450.8,
+          "v": 1101.0
+        },
+        {
+          "o": 450.8,
+          "h": 450.8,
+          "l": 450.3,
+          "c": 450.55,
+          "v": 1947.0
+        },
+        {
+          "o": 450.75,
+          "h": 450.95,
+          "l": 450.55,
+          "c": 450.8,
+          "v": 628.0
+        },
+        {
+          "o": 450.8,
+          "h": 450.85,
+          "l": 450.6,
+          "c": 450.7,
+          "v": 1438.0
+        },
+        {
+          "o": 450.7,
+          "h": 450.95,
+          "l": 450.4,
+          "c": 450.95,
+          "v": 5345.0
+        },
+        {
+          "o": 450.95,
+          "h": 451.35,
+          "l": 450.45,
+          "c": 451.15,
+          "v": 3282.0
+        },
+        {
+          "o": 451.45,
+          "h": 452.5,
+          "l": 451.2,
+          "c": 452.0,
+          "v": 26737.0
+        },
+        {
+          "o": 452.0,
+          "h": 452.4,
+          "l": 452.0,
+          "c": 452.0,
+          "v": 4084.0
+        },
+        {
+          "o": 452.25,
+          "h": 452.9,
+          "l": 452.0,
+          "c": 452.5,
+          "v": 13108.0
+        },
+        {
+          "o": 452.65,
+          "h": 452.7,
+          "l": 452.0,
+          "c": 452.7,
+          "v": 2465.0
+        },
+        {
+          "o": 452.75,
+          "h": 453.55,
+          "l": 452.45,
+          "c": 452.75,
+          "v": 6348.0
+        },
+        {
+          "o": 453.0,
+          "h": 453.25,
+          "l": 452.4,
+          "c": 452.4,
+          "v": 3161.0
+        },
+        {
+          "o": 452.3,
+          "h": 453.35,
+          "l": 452.3,
+          "c": 453.3,
+          "v": 2096.0
+        },
+        {
+          "o": 453.25,
+          "h": 453.25,
+          "l": 452.55,
+          "c": 453.0,
+          "v": 14528.0
+        },
+        {
+          "o": 452.65,
+          "h": 452.65,
+          "l": 451.0,
+          "c": 451.75,
+          "v": 30784.0
+        },
+        {
+          "o": 451.5,
+          "h": 452.1,
+          "l": 451.2,
+          "c": 452.05,
+          "v": 7230.0
+        },
+        {
+          "o": 452.1,
+          "h": 452.75,
+          "l": 451.85,
+          "c": 452.5,
+          "v": 12244.0
+        },
+        {
+          "o": 452.45,
+          "h": 452.8,
+          "l": 452.25,
+          "c": 452.8,
+          "v": 21153.0
+        },
+        {
+          "o": 452.65,
+          "h": 452.95,
+          "l": 450.25,
+          "c": 452.15,
+          "v": 17817.0
+        }
+      ],
+      "bull_score": "1/4",
+      "bear_score": "0/4",
+      "rules_bull": {
+        "Breakout": "NO",
+        "Volume": "YES",
+        "PDH": "NO",
+        "Range": "NO"
+      },
+      "rules_bear": {
+        "Breakout": "NO",
+        "VWAP": "NO",
+        "DL": "NO",
+        "PDL": "NO"
+      },
+      "listed_at": "23:52",
+      "ob_signal": "Absorption",
+      "ob_color": "tag-green",
+      "ob_rating": -2,
+      "ob_sup_res": "S: 446.8 | R: 453.35",
       "ob_4x4": "1/4",
       "combine_score": "1/3",
       "combine_val": 1
@@ -114107,7 +113845,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -114371,7 +114109,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -114635,7 +114373,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -114899,7 +114637,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -115163,7 +114901,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -115427,7 +115165,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -115691,7 +115429,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -115955,7 +115693,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -116219,7 +115957,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -116483,7 +116221,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -116747,7 +116485,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -117011,7 +116749,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -117275,7 +117013,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -117539,7 +117277,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -117803,7 +117541,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -118067,7 +117805,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -118331,7 +118069,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -118595,7 +118333,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -118859,7 +118597,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": 2,
@@ -119123,7 +118861,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -119140,12 +118878,12 @@
       "pct_display": "0.06",
       "day_high": 135580.0,
       "day_low": 134140.0,
-      "vwap": 134922.41,
+      "vwap": 134924.83,
       "vwap_gap": 0.02,
       "hyperflow": "2.9x",
       "max_hyperflow": "4.6x",
       "min_hyperflow": "1.6x",
-      "vol_spurt": "0.87x",
+      "vol_spurt": "0.81x",
       "has_news": false,
       "candles": [
         {
@@ -119387,7 +119125,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -2,
@@ -119651,7 +119389,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -119915,7 +119653,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Imbalance (AMT)",
       "ob_color": "tag-amber",
       "ob_rating": -2,
@@ -120179,7 +119917,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -2,
@@ -120443,7 +120181,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 2,
@@ -120707,7 +120445,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 2,
@@ -120971,7 +120709,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -121235,7 +120973,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -121499,7 +121237,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -121763,7 +121501,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -122027,7 +121765,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -122291,7 +122029,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -122555,7 +122293,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -122819,7 +122557,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -123083,7 +122821,7 @@
         "DL": "NO",
         "PDL": "YES"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": -1,
@@ -123347,7 +123085,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-green",
       "ob_rating": -1,
@@ -123611,276 +123349,12 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
       "ob_sup_res": "S: 4331.0 | R: 4446.7",
       "ob_4x4": "2/4",
-      "combine_score": "1/3",
-      "combine_val": 1
-    },
-    {
-      "symbol": "ATGL",
-      "sector": "Gas",
-      "ltp": 452.35,
-      "pct_chg": -0.41,
-      "pct_display": "0.41",
-      "day_high": 453.55,
-      "day_low": 446.55,
-      "vwap": 450.75,
-      "vwap_gap": 0.35,
-      "hyperflow": "2.5x",
-      "max_hyperflow": "4.0x",
-      "min_hyperflow": "1.4x",
-      "vol_spurt": "0.27x",
-      "has_news": false,
-      "candles": [
-        {
-          "o": 451.85,
-          "h": 451.85,
-          "l": 451.5,
-          "c": 451.5,
-          "v": 1204.0
-        },
-        {
-          "o": 451.45,
-          "h": 451.8,
-          "l": 451.15,
-          "c": 451.3,
-          "v": 4161.0
-        },
-        {
-          "o": 451.1,
-          "h": 451.35,
-          "l": 450.7,
-          "c": 451.0,
-          "v": 5207.0
-        },
-        {
-          "o": 451.0,
-          "h": 451.1,
-          "l": 450.5,
-          "c": 451.1,
-          "v": 1929.0
-        },
-        {
-          "o": 451.1,
-          "h": 451.75,
-          "l": 451.1,
-          "c": 451.75,
-          "v": 6936.0
-        },
-        {
-          "o": 451.85,
-          "h": 451.95,
-          "l": 451.65,
-          "c": 451.65,
-          "v": 8868.0
-        },
-        {
-          "o": 451.65,
-          "h": 451.8,
-          "l": 451.25,
-          "c": 451.55,
-          "v": 5461.0
-        },
-        {
-          "o": 451.55,
-          "h": 451.8,
-          "l": 451.25,
-          "c": 451.6,
-          "v": 5676.0
-        },
-        {
-          "o": 451.5,
-          "h": 451.5,
-          "l": 451.0,
-          "c": 451.1,
-          "v": 5102.0
-        },
-        {
-          "o": 451.1,
-          "h": 451.5,
-          "l": 450.9,
-          "c": 451.2,
-          "v": 3940.0
-        },
-        {
-          "o": 451.2,
-          "h": 451.5,
-          "l": 451.15,
-          "c": 451.35,
-          "v": 2056.0
-        },
-        {
-          "o": 451.35,
-          "h": 451.35,
-          "l": 450.15,
-          "c": 450.15,
-          "v": 2735.0
-        },
-        {
-          "o": 450.4,
-          "h": 450.8,
-          "l": 450.1,
-          "c": 450.65,
-          "v": 936.0
-        },
-        {
-          "o": 450.65,
-          "h": 450.9,
-          "l": 450.4,
-          "c": 450.8,
-          "v": 1101.0
-        },
-        {
-          "o": 450.8,
-          "h": 450.8,
-          "l": 450.3,
-          "c": 450.55,
-          "v": 1947.0
-        },
-        {
-          "o": 450.75,
-          "h": 450.95,
-          "l": 450.55,
-          "c": 450.8,
-          "v": 628.0
-        },
-        {
-          "o": 450.8,
-          "h": 450.85,
-          "l": 450.6,
-          "c": 450.7,
-          "v": 1438.0
-        },
-        {
-          "o": 450.7,
-          "h": 450.95,
-          "l": 450.4,
-          "c": 450.95,
-          "v": 5345.0
-        },
-        {
-          "o": 450.95,
-          "h": 451.35,
-          "l": 450.45,
-          "c": 451.15,
-          "v": 3282.0
-        },
-        {
-          "o": 451.45,
-          "h": 452.5,
-          "l": 451.2,
-          "c": 452.0,
-          "v": 26737.0
-        },
-        {
-          "o": 452.0,
-          "h": 452.4,
-          "l": 452.0,
-          "c": 452.0,
-          "v": 4084.0
-        },
-        {
-          "o": 452.25,
-          "h": 452.9,
-          "l": 452.0,
-          "c": 452.5,
-          "v": 13108.0
-        },
-        {
-          "o": 452.65,
-          "h": 452.7,
-          "l": 452.0,
-          "c": 452.7,
-          "v": 2465.0
-        },
-        {
-          "o": 452.75,
-          "h": 453.55,
-          "l": 452.45,
-          "c": 452.75,
-          "v": 6348.0
-        },
-        {
-          "o": 453.0,
-          "h": 453.25,
-          "l": 452.4,
-          "c": 452.4,
-          "v": 3161.0
-        },
-        {
-          "o": 452.3,
-          "h": 453.35,
-          "l": 452.3,
-          "c": 453.3,
-          "v": 2096.0
-        },
-        {
-          "o": 453.25,
-          "h": 453.25,
-          "l": 452.55,
-          "c": 453.0,
-          "v": 14528.0
-        },
-        {
-          "o": 452.65,
-          "h": 452.65,
-          "l": 451.0,
-          "c": 451.75,
-          "v": 30784.0
-        },
-        {
-          "o": 451.5,
-          "h": 452.1,
-          "l": 451.2,
-          "c": 452.05,
-          "v": 7230.0
-        },
-        {
-          "o": 452.1,
-          "h": 452.75,
-          "l": 451.85,
-          "c": 452.5,
-          "v": 12244.0
-        },
-        {
-          "o": 452.45,
-          "h": 452.8,
-          "l": 452.25,
-          "c": 452.8,
-          "v": 21153.0
-        },
-        {
-          "o": 452.65,
-          "h": 452.95,
-          "l": 452.1,
-          "c": 452.35,
-          "v": 10555.0
-        }
-      ],
-      "bull_score": "1/4",
-      "bear_score": "0/4",
-      "rules_bull": {
-        "Breakout": "NO",
-        "Volume": "YES",
-        "PDH": "NO",
-        "Range": "NO"
-      },
-      "rules_bear": {
-        "Breakout": "NO",
-        "VWAP": "NO",
-        "DL": "NO",
-        "PDL": "NO"
-      },
-      "listed_at": "15:56",
-      "ob_signal": "Absorption",
-      "ob_color": "tag-green",
-      "ob_rating": -1,
-      "ob_sup_res": "S: 446.8 | R: 453.35",
-      "ob_4x4": "1/4",
       "combine_score": "1/3",
       "combine_val": 1
     },
@@ -124139,7 +123613,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -124403,7 +123877,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Volume Profile (HVN)",
       "ob_color": "tag-cyan",
       "ob_rating": 1,
@@ -124667,7 +124141,7 @@
         "DL": "NO",
         "PDL": "NO"
       },
-      "listed_at": "15:56",
+      "listed_at": "23:52",
       "ob_signal": "Absorption",
       "ob_color": "tag-red",
       "ob_rating": 1,
